@@ -1,0 +1,8 @@
+body{
+    background-color: beige;
+}
+.cajas{
+    border: 1px solid black;
+    width: 120px;
+    height: 120px;
+}
