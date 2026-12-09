@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Videoclub</title>
+    <link rel="stylesheet" href="style/estilos.css" />
+    <script defer src="data/datos.js"></script>
+    <script defer src="script/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Videoclub</h1>
+      <p>Registro de películas</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Titulo</th>
+            <th>Tarifa de alquiler (€)</th>
+            <th>Copias</th>
+          </tr>
+        </thead>
+        <tbody id="listado"></tbody>
+      </table>
+      <p>Resultado: <span id="resultado">—</span></p>
+      <button id="actualizar">Actualizar tabla</button>
+    </main>
+  </body>
+</html>

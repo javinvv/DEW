@@ -1,0 +1,1 @@
+Abre index.html en el navegador (preferiblemente mediante Live Server). No se necesitan dependencias. Los datos iniciales están en datos.js y la interfaz en app.js. Puedes consultar el array desde la consola. No es necesario entregar cambios al proyecto: responde en el cuestionario.

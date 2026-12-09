@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="estilos/estilos.css" />
+    <script defer src="datos/datos.js"></script>
+    <script defer src="app/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Biblioteca</h1>
+      <p>Registro de libros</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Titulo</th>
+            <th>Precio unitario (€)</th>
+            <th>Ejemplares</th>
+          </tr>
+        </thead>
+        <tbody id="listado"></tbody>
+      </table>
+      <p>Resultado: <span id="resultado">—</span></p>
+      <button id="actualizar">Actualizar tabla</button>
+    </main>
+  </body>
+</html>
