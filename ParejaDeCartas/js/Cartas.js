@@ -38,11 +38,16 @@ function mostrarCartas(cartas) {
     for (let i = 0; i < cartas.length; i++) {
         let carta = cartas[i];
         let etiqueta = document.createElement("div");
+        const imgReversa = document.createElement("img");
+        imgReversa.setAttribute("src", "/img/cartaDetras.jpeg")
         etiqueta.classList.add("cuadrado");//Añadimos la clase carta al div para posteriormente darle forma en el documento css.
         if(carta.descubierta === true){
-            etiqueta.textContent = carta.numero;//Añadimos el numero de la carta a la etiqueta div.
+            const imgNumero = document.createElement("img");
+            imgNumero.setAttribute("src", "/img/" + bancoImagenes[carta.numero - 1]);
+            etiqueta.appendChild(imgNumero);
+            //Añadimos el numero de la carta a la etiqueta div.
         }else{
-            etiqueta.textContent = "x";
+            etiqueta.appendChild(imgReversa)
         }
         etiqueta.onclick = function() {
             if (carta.descubierta === false) {
