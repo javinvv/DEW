@@ -1,5 +1,4 @@
-let bancoImagenes = ["carta1.jpeg", "carta2.jpeg", "carta3.jpeg", "carta4.jpeg", "carta5.jpeg",  "carta6.jpeg",  "carta7.jpeg",  "carta8.jpeg",  "carta9.jpeg",  "carta10.jpeg",  "carta11.jpeg",  "carta12.jpeg", ]
-let fondo = "/img/cartaDetras.jpeg"
+let bancoImagenes = ["carta1.jpeg", "carta2.jpeg", "carta3.jpeg", "carta4.jpeg", "carta5.jpeg",  "carta6.jpeg",  "carta7.jpeg",  "carta8.jpeg",  "carta9.jpeg",  "carta10.jpeg",  "carta11.jpeg",  "carta12.jpeg", ];
 class Carta{
     constructor(numero, descubierta) {
         this.numero = numero;
@@ -38,8 +37,6 @@ function mostrarCartas(cartas) {
     for (let i = 0; i < cartas.length; i++) {
         let carta = cartas[i];
         let etiqueta = document.createElement("div");
-        const imgReversa = document.createElement("img");
-        imgReversa.setAttribute("src", "/img/cartaDetras.jpeg")
         etiqueta.classList.add("cuadrado");//Añadimos la clase carta al div para posteriormente darle forma en el documento css.
         if(carta.descubierta === true){
             const imgNumero = document.createElement("img");
@@ -47,7 +44,9 @@ function mostrarCartas(cartas) {
             etiqueta.appendChild(imgNumero);
             //Añadimos el numero de la carta a la etiqueta div.
         }else{
-            etiqueta.appendChild(imgReversa)
+            const imgReversa = document.createElement("img");
+            imgReversa.setAttribute("src", "/img/cartaDetras.jpeg");
+            etiqueta.appendChild(imgReversa);
         }
         etiqueta.onclick = function() {
             if (carta.descubierta === false) {
